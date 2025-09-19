@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Botão e Container</title>
+</head>
+<body>
+
+  <button id="meuBotao">Criar Elemento</button>
+  <div id="container"></div>
+  <script src="./aula17.js"></script>
+
+  <form id="meuForm" action="http://google.com">
+    <h2>Esse e o meu Formulario</h2>
+    <button type="submit">Enviar Formulario</button>
+  </form>
+
+  <script>
+    const form = document.getElementById("meuForm")
+    form.addEventListener("submit", (e) => {
+        console.log("Formulario enviado")
+        e.preventDefault()
+        const form = document.getElementById("meuInput.value")
+        console.log("Captura de Valores")
+        
+    })
+  </script>
+</body>
+</html>
